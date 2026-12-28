@@ -1,6 +1,17 @@
 {
     "tiers": [
         {
+            "id": "large",
+            "size": 128,
+            "sponsors": [
+                {
+                    "name": "monbillet.ch",
+                    "url": "https://monbillet.ch",
+                    "avatar": "https://avatars.githubusercontent.com/u/80467109?v=4"
+                }
+            ]
+        },
+        {
             "id": "medium",
             "size": 80,
             "sponsors": [
